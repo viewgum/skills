@@ -33,7 +33,7 @@ In this world scripts to the eleven measured beats, with seven twist kinds and a
 unexplained rules, the one broken and the turn, with a script checker (`claude plugin install rules-horror-story-skill@viewgum`).
 
 Data and tools with no account: [viewgum/short-video-ideas-by-business](https://github.com/viewgum/short-video-ideas-by-business),
-486 short video ideas for 81 kinds of small business as CSV and JSON, and
+short video ideas for small businesses by kind as CSV and JSON, and
 [viewgum/safe-zones-extension](https://github.com/viewgum/safe-zones-extension), a browser extension that shades what each app
 covers on a vertical video on any page.
 
