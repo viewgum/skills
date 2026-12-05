@@ -28,7 +28,14 @@ and a caption checker (`claude plugin install short-form-captions@viewgum`).
 
 For story shorts, [viewgum/in-this-town-story-skill](https://github.com/viewgum/in-this-town-story-skill) writes In this town and
 In this world scripts to the eleven measured beats, with seven twist kinds and a pace and line checker
-(`claude plugin install in-this-town-story-skill@viewgum`).
+(`claude plugin install in-this-town-story-skill@viewgum`), and
+[viewgum/rules-horror-story-skill](https://github.com/viewgum/rules-horror-story-skill) writes rules horror stories: three to five
+unexplained rules, the one broken and the turn, with a script checker (`claude plugin install rules-horror-story-skill@viewgum`).
+
+Data and tools with no account: [viewgum/short-video-ideas-by-business](https://github.com/viewgum/short-video-ideas-by-business),
+486 short video ideas for 81 kinds of small business as CSV and JSON, and
+[viewgum/safe-zones-extension](https://github.com/viewgum/safe-zones-extension), a browser extension that shades what each app
+covers on a vertical video on any page.
 
 ## Install
 
@@ -77,6 +84,8 @@ Then run `/mcp auth viewgum` to sign in.
 ### Claude, ChatGPT, Grok, Gemini, Antigravity, Cursor, VS Code and others
 
 The connector's address is `https://viewgum.com/mcp`. Steps for each assistant are on [viewgum.com/agents](https://viewgum.com/agents).
+When ViewGum asks what the connection may do, tick "Make, change and export shorts with your credits" before pressing Allow if
+the agent should make shorts; that box starts unticked, and without it the connection can read but not spend credits.
 
 <img src="docs/connect-page.png" width="640" alt="The ViewGum page for connecting an AI assistant: a heading, a short explanation of the connector, and a grid of assistants to pick, including Claude, ChatGPT, Grok, Gemini and Perplexity">
 
@@ -101,7 +110,7 @@ With `viewgum-shorts` and the connector:
 
 - "Make a 3D Build short about how a suspension bridge goes up. Show me the price first."
 - "Turn this into a 30 second Explainer: why do cats knead?"
-- "Change the caption word 'its' to 'it's' and trim the first second."
+- "Show two words per caption and add the title as text at the start."
 - "Export it and give me the TikTok caption."
 
 With `short-form-specs`, in a video project:

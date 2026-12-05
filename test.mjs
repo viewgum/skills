@@ -21,7 +21,7 @@ for (const dir of skillDirs) {
 
 const tools = json("./mcp/tools.json");
 const toolNames = new Set(tools.tools.map((t) => t.name));
-const params = new Set(["quote_id", "wait_seconds", "session_id", "kit_id"]);
+const params = new Set(["quote_id", "wait_seconds", "session_id", "kit_id", "quality_levels"]);
 const named = read("./skills/viewgum-shorts/SKILL.md").match(/\b[a-z]+(?:_[a-z]+)+\b/g) ?? [];
 for (const token of new Set(named)) if (!params.has(token)) assert.ok(toolNames.has(token), `viewgum-shorts names ${token}, which the connector does not list`);
 

@@ -1,6 +1,6 @@
 {
   "source": "https://viewgum.com/.well-known/mcp/server-card.json",
-  "checked": "2026-11-18",
+  "checked": "2026-12-04",
   "server": "https://viewgum.com/mcp",
   "tools": [
     {
@@ -61,11 +61,11 @@
     },
     {
       "name": "undo_edit",
-      "description": "Steps free edits back (undo) or forward (redo), or restores a cut's earlier version by number. Free; refused if the short changed since revision."
+      "description": "Steps free edits back (undo) or forward (redo). Free; refused if the short changed since revision."
     },
     {
       "name": "quote_export",
-      "description": "Prices an MP4 export of a short or first cut as a quote_id; nothing is charged until export_short runs with it."
+      "description": "Prices an MP4 export of a short as a quote_id; nothing is charged until export_short runs with it."
     },
     {
       "name": "export_short",

@@ -17,3 +17,6 @@ Install: npx skills add viewgum/skills, or claude plugin marketplace add viewgum
 - [ffmpeg-vertical-video](https://github.com/viewgum/ffmpeg-vertical-video): tested FFmpeg commands for 9:16 video, as an agent skill
 - [short-form-captions](https://github.com/viewgum/short-form-captions): word timestamps to SRT, WebVTT or ASS captions inside the safe zone, and a caption checker
 - [in-this-town-story-skill](https://github.com/viewgum/in-this-town-story-skill): In this town and In this world story scripts to the eleven measured beats, with a pace and line checker
+- [rules-horror-story-skill](https://github.com/viewgum/rules-horror-story-skill): rules horror story scripts (three to five unexplained rules, the rule broken, the turn), with a script checker
+- [short-video-ideas-by-business](https://github.com/viewgum/short-video-ideas-by-business): 486 short video ideas for 81 kinds of small business, CSV and JSON
+- [safe-zones-extension](https://github.com/viewgum/safe-zones-extension): browser extension that shades what TikTok, Reels, Shorts and Facebook Reels cover on a vertical video on any page
