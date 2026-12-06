@@ -63,6 +63,36 @@
       "description": "Writes rules horror story scripts for vertical shorts: a setting with a keeper, three to five unexplained rules, the rule broken and the turn, with a script checker. No account needed.",
       "homepage": "https://github.com/viewgum/rules-horror-story-skill",
       "license": "CC-BY-4.0"
+    },
+    {
+      "name": "stickman-history-video-skill",
+      "source": {
+        "source": "github",
+        "repo": "viewgum/stickman-history-video-skill"
+      },
+      "description": "Writes stickman history video scripts for vertical shorts: the story test, a sourced claims list, one action a line with a scene plan, and a script checker. No account needed.",
+      "homepage": "https://github.com/viewgum/stickman-history-video-skill",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "name": "quiz-shorts-skill",
+      "source": {
+        "source": "github",
+        "repo": "viewgum/quiz-shorts-skill"
+      },
+      "description": "Writes quiz and trivia shorts for vertical video: one to three questions with three answers each, a timer, a reveal with one sentence of why and a source for every answer, with a quiz checker. No account needed.",
+      "homepage": "https://github.com/viewgum/quiz-shorts-skill",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "name": "small-business-video-scripts",
+      "source": {
+        "source": "github",
+        "repo": "viewgum/small-business-video-scripts"
+      },
+      "description": "Fill-in 30-second short video scripts for twelve kinds of local business, filled with the business's own facts and checked for the claim words each trade should back up or cut. No account needed.",
+      "homepage": "https://github.com/viewgum/small-business-video-scripts",
+      "license": "CC-BY-4.0"
     }
   ]
 }

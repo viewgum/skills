@@ -31,6 +31,14 @@ In this world scripts to the eleven measured beats, with seven twist kinds and a
 (`claude plugin install in-this-town-story-skill@viewgum`), and
 [viewgum/rules-horror-story-skill](https://github.com/viewgum/rules-horror-story-skill) writes rules horror stories: three to five
 unexplained rules, the one broken and the turn, with a script checker (`claude plugin install rules-horror-story-skill@viewgum`).
+[viewgum/stickman-history-video-skill](https://github.com/viewgum/stickman-history-video-skill) writes stickman history videos
+with a sourced claims list and a scene plan (`claude plugin install stickman-history-video-skill@viewgum`), and
+[viewgum/quiz-shorts-skill](https://github.com/viewgum/quiz-shorts-skill) writes quiz shorts with three answers, a timer and a
+reveal (`claude plugin install quiz-shorts-skill@viewgum`).
+
+For a local business, [viewgum/small-business-video-scripts](https://github.com/viewgum/small-business-video-scripts) holds
+fill-in 30-second scripts by type of business, with a checker for the claim words each trade should back up or cut
+(`claude plugin install small-business-video-scripts@viewgum`).
 
 Data and tools with no account: [viewgum/short-video-ideas-by-business](https://github.com/viewgum/short-video-ideas-by-business),
 short video ideas for small businesses by kind as CSV and JSON, and
