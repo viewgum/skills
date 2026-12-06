@@ -1,4 +1,6 @@
-// Compares this repo with its sources: the skill and tool list viewgum.com serves, and the specs repository's data. Exit 1 on drift.
+// Compares this repo with its sources: the skill and tool list viewgum.com serves, the specs repository's data, and the industry
+// skills' lock with business-video-skills at the locked commit. Exit 1 on drift.
+import { createHash } from "node:crypto";
 import { readFileSync } from "node:fs";
 
 const local = (p) => readFileSync(new URL(`../${p}`, import.meta.url), "utf8");
@@ -37,8 +39,15 @@ else {
   }
 }
 
+const lock = JSON.parse(local("scripts/business-skills.lock.json"));
+const blobId = (bytes) => createHash("sha1").update(`blob ${bytes.length}\0`).update(bytes).digest("hex");
+for (const [file, id] of Object.entries(lock.files)) {
+  const upstream = await getBytes(`https://raw.githubusercontent.com/viewgum/business-video-skills/${lock.commit}/${file}`);
+  if (blobId(upstream) !== id) drift.push(`${file}: the lock differs from business-video-skills at ${lock.commit.slice(0, 7)}`);
+}
+
 if (drift.length) {
   console.error(drift.join("\n"));
   process.exit(1);
 }
-console.log(unpublished ? "in step with viewgum.com" : "in step with viewgum.com and the specs repository");
+console.log(unpublished ? "in step with viewgum.com and business-video-skills" : "in step with viewgum.com, the specs repository and business-video-skills");

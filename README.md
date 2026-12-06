@@ -1,10 +1,13 @@
 # ViewGum skills for AI agents
 
-Agent skills and an MCP connector for vertical short video, for Claude Code, Codex, Gemini CLI and other agents that read skills.
+Make a finished TikTok, Reel or YouTube Short for a small business from a topic, then edit it and export an MP4, from Cursor,
+Claude Code, Codex, Gemini CLI and other agents that read skills. The plugin is free to install; making, changing and
+exporting a short uses ViewGum credits, and each of those steps is priced before it runs. The other skills need no account.
 
 | Skill | What it teaches the agent | Needs |
 |---|---|---|
-| [`viewgum-shorts`](skills/viewgum-shorts/SKILL.md) | Make, edit and export finished vertical shorts through ViewGum's connector: price first, ask before any paid step, wait for the short to finish, edit by plain words or exact timeline changes, export the MP4 with post copy for each app | The connector, a paid ViewGum plan and credits |
+| [`viewgum-shorts`](skills/viewgum-shorts/SKILL.md) | Make, edit and export finished vertical shorts through ViewGum's connector, for a business or on any topic: price first, ask before any paid step, wait for the short to finish, edit by plain words or exact timeline changes, export the MP4 with post copy for each app | The connector, a ViewGum account and credits |
+| Twelve industry video plans, one per kind of business: [`food-drink-video-plan`](skills/food-drink-video-plan/SKILL.md), [`home-trades-video-plan`](skills/home-trades-video-plan/SKILL.md), [`health-wellness-video-plan`](skills/health-wellness-video-plan/SKILL.md), [`beauty-salon-video-plan`](skills/beauty-salon-video-plan/SKILL.md), [`retail-shop-video-plan`](skills/retail-shop-video-plan/SKILL.md), [`real-estate-video-plan`](skills/real-estate-video-plan/SKILL.md), [`money-insurance-video-plan`](skills/money-insurance-video-plan/SKILL.md), [`auto-shop-video-plan`](skills/auto-shop-video-plan/SKILL.md), [`pet-business-video-plan`](skills/pet-business-video-plan/SKILL.md), [`learning-care-video-plan`](skills/learning-care-video-plan/SKILL.md), [`events-stays-video-plan`](skills/events-stays-video-plan/SKILL.md), [`business-services-video-plan`](skills/business-services-video-plan/SKILL.md) | 15 short video ideas and a 30-day posting calendar from a few lines about the business, with every hook and caption checked against sourced ad and claim rules for its industry | Nothing; Node 18 or newer for the optional claim checker |
 | [`short-form-specs`](skills/short-form-specs/SKILL.md) | Safe zones in pixels for TikTok, YouTube Shorts, Instagram Reels and Facebook Reels, length and caption limits, and how many words fit a length, for any 9:16 video the agent is building (Remotion, HyperFrames, ffmpeg or an editor) | Nothing |
 | [`deslop-script`](skills/deslop-script/SKILL.md) | Find and fix the habits that make a script sound machine-written (filler openers, announced twists, fake contrasts, hype words, stock phrases, explained endings, generic calls to action), with a zero-dependency scanner and a before and after count | Nothing; Node 18 or newer for the optional scanner |
 | [`hook-check`](skills/hook-check/SKILL.md) | Grade the opening line of a short on five criteria from an open benchmark rubric plus two counted checks, then write three rewrites, each scored | Nothing |
@@ -16,10 +19,10 @@ Agent skills and an MCP connector for vertical short video, for Claude Code, Cod
 The figures in `short-form-specs` come from [viewgum/short-form-video-specs](https://github.com/viewgum/short-form-video-specs),
 where each one has its source and the date it was read.
 
-For small businesses, [viewgum/business-video-skills](https://github.com/viewgum/business-video-skills) has twelve more skills,
-one for each kind of business (contractors, restaurants, dentists, salons, real estate agents and more). Each plans a month of
-short videos and checks every line against sourced ad and claim rules for its industry. No account needed. With this
-marketplace added in Claude Code, run `claude plugin install business-video-skills@viewgum`.
+The twelve industry skills come unchanged from [viewgum/business-video-skills](https://github.com/viewgum/business-video-skills),
+where they are written and where each has a README and a full example run. `scripts/sync-business-skills.mjs` copies them from
+the commit in `scripts/business-skills.lock.json`, and `npm test` fails if a copy differs. To install only those twelve, without
+the connector: `claude plugin install business-video-skills@viewgum`.
 
 Two more work offline with no account: [viewgum/ffmpeg-vertical-video](https://github.com/viewgum/ffmpeg-vertical-video), tested
 FFmpeg commands for 9:16 video (`claude plugin install ffmpeg-vertical-video@viewgum`), and
@@ -47,9 +50,20 @@ covers on a vertical video on any page.
 
 ## Install
 
+### Cursor
+
+Once the plugin is listed, add ViewGum from Cursor's marketplace. Before that, or to test a change, clone this repository
+into Cursor's local plugin folder and reload the window:
+
+```sh
+git clone https://github.com/viewgum/skills ~/.cursor/plugins/local/viewgum
+```
+
+Then open Settings, MCP and choose Connect next to the ViewGum server to sign in.
+
 ### Claude Code
 
-The plugin adds the connector and all eight skills:
+The plugin adds the connector and all twenty skills:
 
 ```sh
 claude plugin marketplace add viewgum/skills
@@ -116,10 +130,16 @@ npx -y github:viewgum/skills connect codex
 
 With `viewgum-shorts` and the connector:
 
+- "Make a 20-second TikTok for my bakery about Saturday sourdough."
 - "Make a 3D Build short about how a suspension bridge goes up. Show me the price first."
 - "Turn this into a 30 second Explainer: why do cats knead?"
 - "Show two words per caption and add the title as text at the start."
 - "Export it and give me the TikTok caption."
+
+With an industry skill, no account needed:
+
+- "Plan a month of short videos for a small bakery that sells sourdough and wants more weekend preorders."
+- "Plan a month of TikToks for a roofing company in Ohio."
 
 With `short-form-specs`, in a video project:
 
@@ -134,9 +154,15 @@ When a make is quoted as a range, `make_short` holds the top of the range and ch
 it can cost. The skill tells the agent to show the price and wait for a yes. Asking for an edit quote saves the request and the plan in the short's chat; the edit
 itself waits for `edit_short`.
 
-Reading shorts and credits, exact timeline edits (`propose_edits`, `apply_edit_session`) and checking an export are free on any
-account with access; prices, makes, chat edits and exports need a paid plan. New connections start with a daily credit cap,
-which the account owner can change or remove in ViewGum's settings. Plans and credits: [viewgum.com/pricing](https://viewgum.com/pricing).
+Reading shorts and credits, exact timeline edits (`propose_edits`, `apply_edit_session`) and checking an export are free. Any
+ViewGum account can price, make, change and export shorts from an agent with its own credits, its welcome credits included.
+New connections start with a daily credit cap, which the account owner can change or remove in ViewGum's settings. Plans and
+credits: [viewgum.com/pricing](https://viewgum.com/pricing).
+
+## Testing
+
+[TESTING.md](TESTING.md) has the steps a marketplace reviewer follows: install from a local copy in Cursor or Claude Code,
+connect and sign in, the free calls, then a make and an export, and how to get credits for the review.
 
 ## What the connector does
 
@@ -157,15 +183,19 @@ connector acts only as the person who signed in.
 | Path | For |
 |---|---|
 | `skills/` | The skills, one folder each, read by `npx skills` and by every plugin below |
+| `.cursor-plugin/plugin.json` | Cursor plugin manifest, with the logo and the connector |
 | `.claude-plugin/`, `.mcp.json` | Claude Code plugin and marketplace |
 | `plugin.json`, `mcp.json` | [Agent Plugins](https://agent-plugins.org) manifest, for agents that read it |
+| `assets/` | The logo (`logo.png`, `logo.svg`) and the Claude Code icon |
+| `scripts/sync-business-skills.mjs` | Copies the industry skills from business-video-skills at the commit in `scripts/business-skills.lock.json` |
 | `gemini-extension.json` | Gemini CLI extension |
 | `mcp/tools.json` | The connector's tools, from its public server card |
 | `examples/` | Real, dated runs of the skills, one file each |
 | `bin/viewgum.mjs` | The `make` and `connect` commands above |
 
-`npm test` checks the skills and manifests offline. `npm run check-live` compares `viewgum-shorts` and `mcp/tools.json` with what
-viewgum.com serves now, and the reference files with the specs repository.
+`npm test` checks the skills, the manifests and the industry skill copies offline. `npm run check-live` compares
+`viewgum-shorts` and `mcp/tools.json` with what viewgum.com serves now, the reference files with the specs repository, and the
+industry skill lock with business-video-skills.
 
 ## Privacy and terms
 
@@ -175,4 +205,6 @@ commands download tools, and the skills CLI has its own telemetry setting.
 
 ## License
 
-MIT. The JSON files in `skills/short-form-specs/references/` are CC BY 4.0, credit "ViewGum, viewgum.com". See [LICENSE](LICENSE), [LICENSE-DATA](LICENSE-DATA) and [NOTICE](NOTICE).
+MIT. The JSON files in `skills/short-form-specs/references/` and the twelve industry skill folders (from
+[viewgum/business-video-skills](https://github.com/viewgum/business-video-skills)) are CC BY 4.0, credit "ViewGum, viewgum.com".
+See [LICENSE](LICENSE), [LICENSE-DATA](LICENSE-DATA) and [NOTICE](NOTICE).

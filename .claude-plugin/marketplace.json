@@ -5,12 +5,12 @@
     "email": "support@viewgum.com",
     "url": "https://viewgum.com"
   },
-  "description": "ViewGum's skills and MCP connector for making vertical short videos from an agent, free short video plans for small businesses, story script skills, and tested FFmpeg and caption tools for vertical video.",
+  "description": "ViewGum's MCP connector and skills for making vertical short videos for a business from an agent, free short video plans for small businesses, story script skills, and tested FFmpeg and caption tools for vertical video.",
   "plugins": [
     {
       "name": "viewgum",
       "source": "./",
-      "description": "The ViewGum connector and eight skills: viewgum-shorts (make, edit and export shorts, pricing first) and seven that need no account: deslop-script, hook-check, short-form-script, post-copy, upload-preflight, ai-label-check and short-form-specs.",
+      "description": "The ViewGum connector and twenty skills: viewgum-shorts (make, edit and export shorts, priced first), twelve industry video plans (food and drink, home trades, health and wellness, beauty, retail, real estate, money and insurance, auto, pets, learning and care, events and stays, business services) and seven more that need no account: deslop-script, hook-check, short-form-script, post-copy, upload-preflight, ai-label-check and short-form-specs.",
       "homepage": "https://viewgum.com/agents",
       "license": "MIT AND CC-BY-4.0"
     },
@@ -20,7 +20,7 @@
         "source": "github",
         "repo": "viewgum/business-video-skills"
       },
-      "description": "Short video plans for twelve kinds of small business (15 ideas and a 30-day calendar), with a claim check against sourced ad and claim rules for each industry. No account needed.",
+      "description": "The twelve industry video plan skills on their own, without the connector (the viewgum plugin includes them): 15 short video ideas and a 30-day calendar for a kind of small business, with a claim check against sourced ad and claim rules. No account needed.",
       "homepage": "https://github.com/viewgum/business-video-skills",
       "license": "CC-BY-4.0"
     },

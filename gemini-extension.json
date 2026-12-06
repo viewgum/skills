@@ -1,7 +1,7 @@
 {
   "name": "viewgum",
-  "version": "1.1.0",
-  "description": "Make, edit and export vertical short videos for TikTok, Reels and Shorts through ViewGum's MCP connector, plus free skills for any short video: script deslopping, hook checks, scripts sized to a length, post copy, upload checks, AI label rules, safe zones and limits.",
+  "version": "1.2.0",
+  "description": "Make a finished TikTok, Reel or YouTube Short for a small business from a topic, then edit it and export an MP4, with ViewGum's MCP connector. Free to install; making, changing and exporting a short uses ViewGum credits, priced before each step. Also free skills that need no account: a month of short video ideas for twelve kinds of business with a check against sourced ad and claim rules, script cleanup, hook checks, scripts sized to a length, post copy, upload checks, AI label rules, safe zones and limits.",
   "mcpServers": {
     "viewgum": {
       "httpUrl": "https://viewgum.com/mcp"

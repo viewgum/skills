@@ -2,7 +2,7 @@
   "name": "viewgum-skills",
   "private": true,
   "type": "module",
-  "description": "Agent skills and an MCP connector for vertical short video: specs, scripts, hooks, post copy, upload checks and AI labels for TikTok, YouTube Shorts and Reels.",
+  "description": "Make finished TikToks, Reels and YouTube Shorts for a small business from an agent with ViewGum's MCP connector, plus free agent skills: short video plans by industry, scripts, hooks, post copy, upload checks, AI labels and safe zones.",
   "license": "(MIT AND CC-BY-4.0)",
   "author": "ViewGum (https://viewgum.com)",
   "homepage": "https://github.com/viewgum/skills#readme",
@@ -15,8 +15,13 @@
     "agent-skills",
     "claude-code",
     "codex",
+    "cursor",
     "gemini-cli",
     "mcp",
+    "small-business",
+    "business-video",
+    "marketing",
+    "content-calendar",
     "short-form-video",
     "tiktok",
     "youtube-shorts",
@@ -24,7 +29,8 @@
   ],
   "scripts": {
     "test": "node test.mjs && node bin-test.mjs && node scan-test.mjs",
-    "check-live": "node scripts/check-live.mjs"
+    "check-live": "node scripts/check-live.mjs",
+    "sync-business-skills": "node scripts/sync-business-skills.mjs"
   },
   "engines": {
     "node": ">=18"

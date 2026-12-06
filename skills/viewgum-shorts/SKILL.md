@@ -1,6 +1,6 @@
 ---
 name: viewgum-shorts
-description: Make, edit and export vertical short videos (TikTok, Reels, Shorts) with the ViewGum MCP connector. Use when the person asks for a short video, a faceless short, a Reel or a TikTok on a topic, or to change or export one made with ViewGum.
+description: Make, edit and export a finished vertical short for TikTok, Instagram Reels or YouTube Shorts with the ViewGum MCP connector. Use when someone asks to make a TikTok, Reel, Short or short video for a business (a bakery, restaurant, salon, shop or any small business), wants a faceless short from a topic, or wants to change or export a ViewGum short.
 ---
 
 # Making shorts with ViewGum
