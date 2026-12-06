@@ -4,6 +4,12 @@ Make a finished TikTok, Reel or YouTube Short for a small business from a topic,
 Claude Code, Codex, Gemini CLI and other agents that read skills. The plugin is free to install; making, changing and
 exporting a short uses ViewGum credits, and each of those steps is priced before it runs. The other skills need no account.
 
+<img src="docs/demo.gif" width="240" alt="The first 10 seconds of a vertical short made with ViewGum for a cafe: a 3D coffee grinder fills a portafilter with grounds, with a caption at the center">
+
+A 3D Build short about a latte, made with ViewGum for a cafe (the first 10 seconds). Steps for each assistant are on
+[viewgum.com/agents](https://viewgum.com/agents), and short video ideas for each kind of business are on
+[viewgum.com/for](https://viewgum.com/for).
+
 | Skill | What it teaches the agent | Needs |
 |---|---|---|
 | [`viewgum-shorts`](skills/viewgum-shorts/SKILL.md) | Make, edit and export finished vertical shorts through ViewGum's connector, for a business or on any topic: price first, ask before any paid step, wait for the short to finish, edit by plain words or exact timeline changes, export the MP4 with post copy for each app | The connector, a ViewGum account and credits |
@@ -184,9 +190,12 @@ connector acts only as the person who signed in.
 |---|---|
 | `skills/` | The skills, one folder each, read by `npx skills` and by every plugin below |
 | `.cursor-plugin/plugin.json` | Cursor plugin manifest, with the logo and the connector |
+| `server.json` | The connector's entry in the official MCP Registry's format |
+| `glama.json` | Who maintains this repository, for [Glama](https://glama.ai)'s MCP directory |
 | `.claude-plugin/`, `.mcp.json` | Claude Code plugin and marketplace |
 | `plugin.json`, `mcp.json` | [Agent Plugins](https://agent-plugins.org) manifest, for agents that read it |
 | `assets/` | The logo (`logo.png`, `logo.svg`) and the Claude Code icon |
+| `docs/` | The demo GIF and the connect page picture |
 | `scripts/sync-business-skills.mjs` | Copies the industry skills from business-video-skills at the commit in `scripts/business-skills.lock.json` |
 | `gemini-extension.json` | Gemini CLI extension |
 | `mcp/tools.json` | The connector's tools, from its public server card |

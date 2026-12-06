@@ -65,6 +65,9 @@ assert.equal(json("./.mcp.json").mcpServers.viewgum.type, "http");
 assert.equal(json("./mcp.json").mcpServers.viewgum.url, MCP_URL);
 assert.equal(json("./mcp.json").mcpServers.viewgum.type, "streamable-http");
 assert.equal(gemini.mcpServers.viewgum.httpUrl, MCP_URL);
+const registry = json("./server.json");
+assert.deepEqual(registry.remotes, [{ type: "streamable-http", url: MCP_URL }]);
+assert.deepEqual(json("./glama.json").maintainers, ["viewgum-bot"]);
 assert.equal(tools.server, MCP_URL);
 
 const z = json("./skills/short-form-specs/references/safe-zones.json");
