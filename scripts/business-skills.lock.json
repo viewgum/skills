@@ -1,6 +1,6 @@
 {
   "repository": "https://github.com/viewgum/business-video-skills",
-  "commit": "9542b206a2778273d86377ebc01ee2d23b35723a",
+  "commit": "88138e08539253f49651b349d7dda4d51e9361dc",
   "license": "CC-BY-4.0",
   "files": {
     "skills/auto-shop-video-plan/SKILL.md": "51724240ad2bfca6cc58122837f3ad22cdd40f43",
@@ -11,9 +11,9 @@
     "skills/beauty-salon-video-plan/check.mjs": "a2e6bdfafa09a50d18d393f1dfed4bff037ec907",
     "skills/beauty-salon-video-plan/rules/beauty.yaml": "35896ffda068c352143b4d7ceb21c9e9b9d8e262",
     "skills/beauty-salon-video-plan/rules/every-business.yaml": "3647dfa7120ae50efec130d8bfd1d8290de9ace7",
-    "skills/business-services-video-plan/SKILL.md": "da985a6bede5036e3ad1706aa932e5ff51e564bb",
+    "skills/business-services-video-plan/SKILL.md": "47211eac7ce9db2710ba74ac61a4958f65b84492",
     "skills/business-services-video-plan/check.mjs": "a2e6bdfafa09a50d18d393f1dfed4bff037ec907",
-    "skills/business-services-video-plan/rules/business-services.yaml": "d28b61228f48d090c1bddb7ee1ef2fb8a04fa218",
+    "skills/business-services-video-plan/rules/business-services.yaml": "1d17dc0d8001454216b8213499b61770579b5378",
     "skills/business-services-video-plan/rules/every-business.yaml": "3647dfa7120ae50efec130d8bfd1d8290de9ace7",
     "skills/events-stays-video-plan/SKILL.md": "ff1d063c2dc3ed97de676be373f62b724ccf4953",
     "skills/events-stays-video-plan/check.mjs": "a2e6bdfafa09a50d18d393f1dfed4bff037ec907",

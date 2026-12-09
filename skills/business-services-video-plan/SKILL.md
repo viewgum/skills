@@ -83,7 +83,7 @@ Your floor, your machines and your team film well; keep clients' screens, docume
 
 Each rule in bold is the practice for short videos; after it comes what the source says. From `rules/business-services.yaml`:
 
-- **Never call a setup unhackable or breach-proof; show what a safeguard does.** Section 5 of the FTC Act declares unfair or deceptive acts or practices in or affecting commerce unlawful. Applies in: United States. Source: [15 U.S. Code 45, Unfair methods of competition unlawful; prevention by Commission (FTC Act, section 5)](https://www.law.cornell.edu/uscode/text/15/45), read 2026-11-20. Id `security-claims`.
+- **For IT services, never call a setup unhackable or breach-proof; show what a safeguard does.** Section 5 of the FTC Act declares unfair or deceptive acts or practices in or affecting commerce unlawful. Applies in: United States. Source: [15 U.S. Code 45, Unfair methods of competition unlawful; prevention by Commission (FTC Act, section 5)](https://www.law.cornell.edu/uscode/text/15/45), read 2026-11-20. Id `security-claims`.
 
 And from `rules/every-business.yaml`, for every business:
 

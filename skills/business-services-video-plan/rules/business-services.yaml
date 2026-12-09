@@ -18,9 +18,10 @@ rules:
       Section 5 of the FTC Act declares unfair or deceptive acts or practices in or affecting commerce
       unlawful.
     do: >-
-      Never call a setup unhackable or breach-proof; show what a safeguard does.
+      For IT services, never call a setup unhackable or breach-proof; show what a safeguard does.
     explanation: >-
-      ViewGum's IT services page applies it to security claims in shorts.
+      ViewGum's IT services page applies it to security claims in shorts. Its pages for the group's other
+      kinds (cleaning, staffing, printing, logistics, manufacturing) do not carry it.
     where: United States
     source:
       title: "15 U.S. Code 45, Unfair methods of competition unlawful; prevention by Commission (FTC Act, section 5)"
