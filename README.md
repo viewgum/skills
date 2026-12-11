@@ -47,7 +47,12 @@ reveal (`claude plugin install quiz-shorts-skill@viewgum`).
 
 For a local business, [viewgum/small-business-video-scripts](https://github.com/viewgum/small-business-video-scripts) holds
 fill-in 30-second scripts by type of business, with a checker for the claim words each trade should back up or cut
-(`claude plugin install small-business-video-scripts@viewgum`).
+(`claude plugin install small-business-video-scripts@viewgum`), and
+[viewgum/gpt-6.3-small-business-prompts](https://github.com/viewgum/gpt-6.3-small-business-prompts) has prompts for thirteen
+trades to paste into GPT-6.3 Astra or any chat model: a script, a script from a photo, post copy and a month of topics.
+[viewgum/gpt-6.3-video-script-skill](https://github.com/viewgum/gpt-6.3-video-script-skill) writes and checks the spoken script
+for any vertical short, following OpenAI's prompting advice for GPT-6.3 Astra
+(`claude plugin install gpt-6-3-video-script-skill@viewgum`).
 
 Data and tools with no account: [viewgum/short-video-ideas-by-business](https://github.com/viewgum/short-video-ideas-by-business),
 short video ideas for small businesses by kind as CSV and JSON, and

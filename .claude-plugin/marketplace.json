@@ -93,6 +93,16 @@
       "description": "Fill-in 30-second short video scripts for twelve kinds of local business, filled with the business's own facts and checked for the claim words each trade should back up or cut. No account needed.",
       "homepage": "https://github.com/viewgum/small-business-video-scripts",
       "license": "CC-BY-4.0"
+    },
+    {
+      "name": "gpt-6-3-video-script-skill",
+      "source": {
+        "source": "github",
+        "repo": "viewgum/gpt-6.3-video-script-skill"
+      },
+      "description": "Writes the spoken script for any vertical short: asks who will watch and what they should do, starts on the topic, fits the length in words, adds on-screen text and post copy, and checks it with a script checker. Follows OpenAI's prompting advice for GPT-6.3 Astra. No account needed.",
+      "homepage": "https://github.com/viewgum/gpt-6.3-video-script-skill",
+      "license": "CC-BY-4.0"
     }
   ]
 }

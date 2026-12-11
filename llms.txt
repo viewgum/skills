@@ -25,5 +25,7 @@ Install: npx skills add viewgum/skills, or claude plugin marketplace add viewgum
 - [stickman-history-video-skill](https://github.com/viewgum/stickman-history-video-skill): stickman history video scripts with a sourced claims list and a scene plan, with a script checker
 - [quiz-shorts-skill](https://github.com/viewgum/quiz-shorts-skill): quiz and trivia shorts (three answers, a timer, a reveal with why), with a quiz checker
 - [small-business-video-scripts](https://github.com/viewgum/small-business-video-scripts): fill-in 30-second short video scripts by type of local business, with a script checker
+- [gpt-6.3-small-business-prompts](https://github.com/viewgum/gpt-6.3-small-business-prompts): prompts for thirteen local trades to paste into GPT-6.3 Astra or any chat model (script, script from a photo, post copy, a month of topics)
+- [gpt-6.3-video-script-skill](https://github.com/viewgum/gpt-6.3-video-script-skill): spoken scripts for any vertical short, following OpenAI's prompting advice for GPT-6.3 Astra, with a script checker
 - [short-video-ideas-by-business](https://github.com/viewgum/short-video-ideas-by-business): short video ideas for small businesses by kind, CSV and JSON
 - [safe-zones-extension](https://github.com/viewgum/safe-zones-extension): browser extension that shades what TikTok, Reels, Shorts and Facebook Reels cover on a vertical video on any page
