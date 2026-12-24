@@ -27,7 +27,9 @@ if (JSON.stringify(live) !== JSON.stringify(ours)) drift.push("mcp/tools.json di
 
 const names = ["safe-zones", "length-limits", "text-limits", "speaking-rates"];
 const specs = await Promise.all(names.map((name) => fetch(`https://raw.githubusercontent.com/viewgum/short-form-video-specs/main/data/${name}.json`)));
-const repo = await fetch("https://api.github.com/repos/viewgum/short-form-video-specs", { headers: { "user-agent": "viewgum-skills-check" } });
+// Without a sign-in GitHub allows 60 calls an hour per address, and its runners share theirs.
+const token = process.env.GITHUB_TOKEN;
+const repo = await fetch("https://api.github.com/repos/viewgum/short-form-video-specs", { headers: { "user-agent": "viewgum-skills-check", ...(token ? { authorization: `Bearer ${token}` } : {}) } });
 if (repo.status !== 200 && repo.status !== 404) throw new Error(`api.github.com answered ${repo.status}`);
 const unpublished = repo.status === 404;
 if (unpublished) console.log("The specs repository is not published yet: references/ was not compared.");
