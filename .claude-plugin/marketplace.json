@@ -10,7 +10,7 @@
     {
       "name": "viewgum",
       "source": "./",
-      "description": "The ViewGum connector and twenty skills: viewgum-shorts (make, edit and export shorts, priced first), twelve industry video plans (food and drink, home trades, health and wellness, beauty, retail, real estate, money and insurance, auto, pets, learning and care, events and stays, business services) and seven more that need no account: deslop-script, hook-check, short-form-script, post-copy, upload-preflight, ai-label-check and short-form-specs.",
+      "description": "The ViewGum connector and twenty-one skills: viewgum-autopilot (the week Autopilot plans, makes and posts for a business, AI avatars, ideas and posts), viewgum-shorts (make, edit and export shorts, priced first), twelve industry video plans (food and drink, home trades, health and wellness, beauty, retail, real estate, money and insurance, auto, pets, learning and care, events and stays, business services) and seven more that need no account: deslop-script, hook-check, short-form-script, post-copy, upload-preflight, ai-label-check and short-form-specs.",
       "homepage": "https://viewgum.com/agents",
       "license": "MIT AND CC-BY-4.0"
     },

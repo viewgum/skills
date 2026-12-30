@@ -2,7 +2,7 @@
   "name": "viewgum-skills",
   "private": true,
   "type": "module",
-  "description": "Make finished TikToks, Reels and YouTube Shorts for a small business from an agent with ViewGum's MCP connector, plus free agent skills: short video plans by industry, scripts, hooks, post copy, upload checks, AI labels and safe zones.",
+  "description": "Short videos for a small business from an agent with ViewGum's MCP connector: Autopilot for the week, AI avatars, single TikToks, Reels and YouTube Shorts, plus free agent skills: short video plans by industry, scripts, hooks, post copy, upload checks, AI labels and safe zones.",
   "license": "(MIT AND CC-BY-4.0)",
   "author": "ViewGum (https://viewgum.com)",
   "homepage": "https://github.com/viewgum/skills#readme",

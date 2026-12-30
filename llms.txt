@@ -1,8 +1,10 @@
 # ViewGum skills
 
-> Make a finished TikTok, Reel or YouTube Short for a small business from a topic, then edit it and export an MP4, from Cursor,
-> Claude Code, Codex, Gemini CLI and other agents that read skills. viewgum-shorts does it through ViewGum's MCP connector: the
-> plugin is free to install, and making, changing and exporting a short uses ViewGum credits, priced before each step. Nineteen
+> Short videos for small businesses, looked after from Cursor, Claude Code, Codex, Gemini CLI and other agents that read skills.
+> viewgum-autopilot sees and changes the week ViewGum's Autopilot plans, makes and posts for a business, finds AI avatars who speak
+> for it, and gets ideas and voices. viewgum-shorts makes a finished TikTok, Reel or YouTube Short from a topic, edits it and exports
+> an MP4. Both work through ViewGum's MCP connector: the plugin is free to install, and making, changing and exporting a short uses
+> ViewGum credits, priced before each step. Nineteen
 > skills work with no account: twelve industry video plans (15 ideas and a 30-day calendar for a kind of small business, with
 > a check against sourced ad and claim rules), and specs, script writing and cleanup, hook grading, post copy, upload checks
 > and AI labels.

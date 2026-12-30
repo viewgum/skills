@@ -1,11 +1,11 @@
 {
   "source": "https://viewgum.com/.well-known/mcp/server-card.json",
-  "checked": "2026-12-04",
+  "checked": "2026-12-29",
   "server": "https://viewgum.com/mcp",
   "tools": [
     {
       "name": "get_credits",
-      "description": "The account's plan and credits left. Free."
+      "description": "The account's plan, when it renews and the credits left. Free."
     },
     {
       "name": "list_formats",
@@ -82,6 +82,62 @@
     {
       "name": "save_kit",
       "description": "Changes the kit_id kit (make_default picks it), else saves a new one from a preset, a copy or surprise. Free."
+    },
+    {
+      "name": "list_choices",
+      "description": "What quote_short can take: voices with their voice_id and a sample, topic ideas, or the AI avatars who can speak in a business's videos, with pictures and prices. Free, ideas within a daily limit."
+    },
+    {
+      "name": "get_business",
+      "description": "What is saved about the business or channel: its brand profile, the last read of its website with each fact's state, and its competitor studies. Free."
+    },
+    {
+      "name": "confirm_business",
+      "description": "Keeps or drops facts read from the person's website, or gaps from a competitor study, as the person decided each: their videos may use kept ones and never dropped ones. Free."
+    },
+    {
+      "name": "quote_research",
+      "description": "Prices new ideas on a word, a read of the person's own website or a study of a competitor as a quote_id; nothing is read or charged until run_research runs with it."
+    },
+    {
+      "name": "list_posts",
+      "description": "The connected apps, the page to connect another, and the posts due in a window of days: scheduled, sent with their public page, or failed and why. Free."
+    },
+    {
+      "name": "prepare_post",
+      "description": "Prepares an exported short as a post to TikTok, Instagram or YouTube: checks apps, words and time and returns a ViewGum page where one press posts or schedules it. It posts nothing itself."
+    },
+    {
+      "name": "move_post",
+      "description": "Moves a scheduled post to another time ahead, or changes its words: those come back to read with a quote_id, and are saved when it is called again with it after the person's yes. Free."
+    },
+    {
+      "name": "stop",
+      "description": "Stops a short being made, its export, a post that is not sent yet, or posting, to one app or everywhere. The answer says what was charged and what came back."
+    },
+    {
+      "name": "run_research",
+      "description": "Runs what a quote_research quote priced and charges exactly that; one quote_id never charges twice. Ideas come at once, and get_business shows the other reads once done."
+    },
+    {
+      "name": "get_autopilot",
+      "description": "Autopilot makes videos for a business every week and posts them. Call this first when the person wants regular videos, automatic posting or their marketing on autopilot. It says whether it is on, its days, formats, time, credits a month, limit and next videos, the formats a day can have, the models that can write them, and in steps what is still missing, each with its link. Free."
+    },
+    {
+      "name": "set_autopilot",
+      "description": "Sets which videos Autopilot makes and posts every week, like one every Tuesday at 10:00 or as many a week as videos_a_week_most in get_autopilot says: the weekdays, each day's format, the time, the length, the model that writes them, the monthly limit and the apps' AI label. What is left out stays as it is. It answers with the credits a month and saves nothing yet. While Autopilot is off, or when the monthly limit would rise, it gives settings_url: a ViewGum page with all of it filled in, where the person's one press starts it. Otherwise it gives a quote_id: on the person's yes, call it again with that alone and it is saved."
+    },
+    {
+      "name": "list_week",
+      "description": "One week of the business's posting calendar: each video's day, time, apps, topic, state, credits and what it needs from the person, with why and the page that opens its day. waiting lists everything that needs the person, soonest first, also outside this week. A post that did not go out says so for each app, with the reason. Free."
+    },
+    {
+      "name": "approve_item",
+      "description": "The person's yes to one planned video of list_week, in two calls. With item_id alone nothing is made or charged: it answers with the day, the title, the video, its exact credits, what happens once it is finished, and a quote_id. Show the person all of it. Only on their yes, call it again with that quote_id: the video is made and exactly those credits are taken right then, once. A video the person approves in the chat is made and then waits; it is posted only after they watched it and said yes in ViewGum. A video that was already approved in ViewGum, by them or by Autopilot, and only had to be made, is posted at its planned time by itself once it is made, with no other press, unless the answer says it waits for them. Only for an item with can_approve; Autopilot approves and makes the others itself, or they wait for something the person does in ViewGum."
+    },
+    {
+      "name": "change_day",
+      "description": "Changes one day of the calendar on the person's word. skip leaves a video out before it is made, pause stops Autopilot from making and posting anything, take_back brings a skipped video back, topic gives a day whose state is no_topic a topic of the person's own. Where Autopilot would then make that video by itself, take_back and topic change nothing at first: they answer with its credits, what happens once it is finished, and a quote_id. Show the person that and, only on their yes, call again with that quote_id. Both need a connection that may spend credits. set_autopilot changes its days, formats, time and limit. Starting it again is done in ViewGum."
     }
   ]
 }

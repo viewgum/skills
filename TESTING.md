@@ -21,7 +21,7 @@ git clone https://github.com/viewgum/skills ~/.cursor/plugins/local/viewgum
 Restart Cursor, or run **Developer: Reload Window**. Open **Customize** and check that the plugin shows:
 
 - the MCP server `viewgum` (`https://viewgum.com/mcp`), listed as `plugin-viewgum-viewgum`
-- the skills: `viewgum-shorts`, twelve industry video plans (`food-drink-video-plan`, `home-trades-video-plan` and the
+- the skills: `viewgum-shorts`, `viewgum-autopilot`, twelve industry video plans (`food-drink-video-plan`, `home-trades-video-plan` and the
   others) and seven that need no account (`deslop-script`, `hook-check`, `short-form-script`, `post-copy`, `upload-preflight`,
   `ai-label-check`, `short-form-specs`)
 
@@ -62,6 +62,15 @@ Nothing in this step spends credits. Ask the agent, one at a time:
 | "What ViewGum formats can I use?" | `list_formats` |
 | "How many ViewGum credits do I have?" | `get_credits` |
 | "What would a 20-second TikTok for a bakery about Saturday sourdough cost?" | `quote_short`: a price in credits and a `quote_id`, nothing charged |
+
+Autopilot and AI avatars, also free to ask about. Autopilot's tools show on an account with the Pro or Studio plan:
+
+| Ask | Tool it calls |
+|---|---|
+| "What videos does Autopilot have planned for my business this week?" | `list_week` |
+| "Set up a video for my bakery every Tuesday and Friday at 10 AM." | `set_autopilot`: the days, the credits a month and a link. One press on that page turns it on; nothing is saved before |
+| "Which AI avatars could speak for my bakery?" | `list_choices` |
+| "Price a video where the first one talks about our holiday hours." | `quote_short`: the price and a link where one press starts it |
 
 ## 4. Make, change and export a short
 

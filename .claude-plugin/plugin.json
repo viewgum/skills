@@ -1,7 +1,7 @@
 {
   "name": "viewgum",
-  "description": "Make a finished TikTok, Reel or YouTube Short for a small business from a topic, then edit it and export an MP4, with ViewGum's MCP connector. Free to install; making, changing and exporting a short uses ViewGum credits, priced before each step. Also free skills that need no account: a month of short video ideas for twelve kinds of business with a check against sourced ad and claim rules, script cleanup, hook checks, scripts sized to a length, post copy, upload checks, AI label rules, safe zones and limits.",
-  "version": "1.2.0",
+  "description": "Short videos for a small business with ViewGum's MCP connector: Autopilot plans, makes and posts the week, AI avatars speak for the business, and single TikToks, Reels and YouTube Shorts are made from a topic, edited and exported as an MP4. Free to install; making, changing and exporting a short uses ViewGum credits, priced before each step. Also free skills that need no account: a month of short video ideas for twelve kinds of business with a check against sourced ad and claim rules, script cleanup, hook checks, scripts sized to a length, post copy, upload checks, AI label rules, safe zones and limits.",
+  "version": "1.3.0",
   "author": {
     "name": "ViewGum",
     "email": "support@viewgum.com",
@@ -12,6 +12,8 @@
   "license": "MIT AND CC-BY-4.0",
   "keywords": [
     "small-business",
+    "autopilot",
+    "ai-avatar",
     "business-video",
     "marketing",
     "video",

@@ -8,7 +8,7 @@ const read = (p) => readFileSync(new URL(p, import.meta.url), "utf8");
 const json = (p) => JSON.parse(read(p));
 const MCP_URL = "https://viewgum.com/mcp";
 
-const OWN = ["ai-label-check", "deslop-script", "hook-check", "post-copy", "short-form-script", "short-form-specs", "upload-preflight", "viewgum-shorts"];
+const OWN = ["ai-label-check", "deslop-script", "hook-check", "post-copy", "short-form-script", "short-form-specs", "upload-preflight", "viewgum-autopilot", "viewgum-shorts"];
 const lock = json("./scripts/business-skills.lock.json");
 const industry = [...new Set(Object.keys(lock.files).map((p) => p.split("/")[1]))].sort();
 assert.equal(industry.length, 12);
@@ -40,6 +40,9 @@ const toolNames = new Set(tools.tools.map((t) => t.name));
 const params = new Set(["quote_id", "wait_seconds", "session_id", "kit_id", "quality_levels"]);
 const named = read("./skills/viewgum-shorts/SKILL.md").match(/\b[a-z]+(?:_[a-z]+)+\b/g) ?? [];
 for (const token of new Set(named)) if (!params.has(token)) assert.ok(toolNames.has(token), `viewgum-shorts names ${token}, which the connector does not list`);
+assert.equal(toolNames.size, 34);
+const fields = new Set(["quote_id", "settings_url", "make_url", "person_id", "voice_id"]);
+for (const token of new Set(read("./skills/viewgum-autopilot/SKILL.md").match(/\b[a-z]+(?:_[a-z]+)+\b/g) ?? [])) if (!fields.has(token)) assert.ok(toolNames.has(token), `viewgum-autopilot names ${token}, which is no tool of the connector`);
 
 const claude = json("./.claude-plugin/plugin.json");
 const portable = json("./plugin.json");
@@ -86,6 +89,6 @@ for (const [id, label] of [["tiktok", "TikTok"], ["youtube-shorts", "YouTube Sho
   assert.ok(specs.includes(`| ${label} | ${b.left}, ${b.top}, ${b.right}, ${b.bottom} |`), `${id} row disagrees with the data`);
 }
 
-const files = ["README.md", "skills/viewgum-shorts/SKILL.md", "skills/short-form-specs/SKILL.md", "skills/hook-check/SKILL.md", "skills/short-form-script/SKILL.md", "skills/post-copy/SKILL.md", "skills/upload-preflight/SKILL.md", "skills/ai-label-check/SKILL.md", "skills/deslop-script/SKILL.md", "skills/deslop-script/scan.mjs", "examples/deslop-script/2026-11-19-pay-yourself-first.md", "examples/deslop-script/2026-11-19-cold-brew.md", "examples/hook-check/2026-11-19-cat-gifts.md", "examples/upload-preflight/2026-11-19-demo-clip.md", "examples/short-form-script/2026-11-19-sunscreen-window.md", "bin/viewgum.mjs", ".claude-plugin/plugin.json", ".claude-plugin/marketplace.json", "plugin.json", "gemini-extension.json", ".cursor-plugin/plugin.json", "TESTING.md", "llms.txt", "NOTICE"];
+const files = ["README.md", "skills/viewgum-shorts/SKILL.md", "skills/viewgum-autopilot/SKILL.md", "skills/short-form-specs/SKILL.md", "skills/hook-check/SKILL.md", "skills/short-form-script/SKILL.md", "skills/post-copy/SKILL.md", "skills/upload-preflight/SKILL.md", "skills/ai-label-check/SKILL.md", "skills/deslop-script/SKILL.md", "skills/deslop-script/scan.mjs", "examples/deslop-script/2026-11-19-pay-yourself-first.md", "examples/deslop-script/2026-11-19-cold-brew.md", "examples/hook-check/2026-11-19-cat-gifts.md", "examples/upload-preflight/2026-11-19-demo-clip.md", "examples/short-form-script/2026-11-19-sunscreen-window.md", "bin/viewgum.mjs", ".claude-plugin/plugin.json", ".claude-plugin/marketplace.json", "plugin.json", "gemini-extension.json", ".cursor-plugin/plugin.json", "TESTING.md", "llms.txt", "NOTICE"];
 for (const f of files) assert.doesNotMatch(read(`./${f}`), /[\u2013\u2014]/, `${f} has a dash character`);
 console.log("ok");
