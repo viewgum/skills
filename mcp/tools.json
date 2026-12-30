@@ -109,7 +109,7 @@
     },
     {
       "name": "move_post",
-      "description": "Moves a scheduled post to another time ahead, or changes its words: those come back to read with a quote_id, and are saved when it is called again with it after the person's yes. Free."
+      "description": "Moves a scheduled post to another time ahead, or changes its words or AI label: that change comes back first with a quote_id, and is saved when called again with it after the person's yes. Free."
     },
     {
       "name": "stop",
@@ -125,7 +125,7 @@
     },
     {
       "name": "set_autopilot",
-      "description": "Sets which videos Autopilot makes and posts every week, like one every Tuesday at 10:00 or as many a week as videos_a_week_most in get_autopilot says: the weekdays, each day's format, the time, the length, the model that writes them, the monthly limit and the apps' AI label. What is left out stays as it is. It answers with the credits a month and saves nothing yet. While Autopilot is off, or when the monthly limit would rise, it gives settings_url: a ViewGum page with all of it filled in, where the person's one press starts it. Otherwise it gives a quote_id: on the person's yes, call it again with that alone and it is saved."
+      "description": "Sets which videos Autopilot makes and posts every week, like one every Tuesday at 10:00, or two a day at 9:00 and 18:00 in different formats: the weekdays, each video's format and time, the length, the model that writes them, the monthly limit and the apps' AI label. What is left out stays as it is. It answers with the credits a month and saves nothing yet. While Autopilot is off, or when the monthly limit would rise, it gives settings_url: a ViewGum page with all of it filled in, where the person's one press starts it. Otherwise it gives a quote_id: on the person's yes, call it again with that alone and it is saved."
     },
     {
       "name": "list_week",
